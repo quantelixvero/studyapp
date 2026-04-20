@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Adib</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Adib.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="projects.html" style="color: var(--secondary);">Projects</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="text-gradient">My Projects</h1>
+        <p style="color: var(--text-muted); margin-bottom: 40px; font-size: 1.1rem;">
+            Things I've built to boost my productivity and help other students.
+        </p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
+            <!-- Project 1 -->
+            <div class="glass-panel" style="display: flex; flex-direction: column;">
+                <h2 style="color: var(--primary);">Study Tracker</h2>
+                <div style="display: flex; gap: 8px; margin-bottom: 16px;">
+                    <span style="background: rgba(79, 70, 229, 0.2); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; color: #a5b4fc;">HTML</span>
+                    <span style="background: rgba(79, 70, 229, 0.2); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; color: #a5b4fc;">CSS</span>
+                    <span style="background: rgba(236, 72, 153, 0.2); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; color: #fbcfe8;">JS (Vanilla)</span>
+                </div>
+                <p style="color: var(--text-muted); margin-bottom: 20px; flex: 1;">
+                    A personalized Pomodoro-style timer and dashboard. It tracks daily study hours by subject, saves sessions locally, and visualizes weekly progress with Chart.js.
+                </p>
+                <a href="dashboard.html" class="btn btn-primary" style="text-align: center;">Open App</a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-panel" style="display: flex; flex-direction: column;">
+                <h2 style="color: var(--primary);">Notes Hub</h2>
+                <div style="display: flex; gap: 8px; margin-bottom: 16px;">
+                    <span style="background: rgba(16, 185, 129, 0.2); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; color: #6ee7b7;">Blogger</span>
+                    <span style="background: rgba(79, 70, 229, 0.2); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; color: #a5b4fc;">SEO</span>
+                </div>
+                <p style="color: var(--text-muted); margin-bottom: 20px; flex: 1;">
+                    A comprehensive repository of my HSC notes, formulas, and PDF resources categorized strictly by subject. Designed with a clean theme for easy reading.
+                </p>
+                <a href="https://seadib.blogspot.com" target="_blank" class="btn btn-outline" style="text-align: center;">Visit Site</a>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="glass-panel" style="display: flex; flex-direction: column; border-style: dashed;">
+                <h2 style="color: var(--text-muted);">Future Project</h2>
+                <p style="color: var(--text-muted); margin-bottom: 20px; flex: 1;">
+                    Planning to build a full-stack Question Bank app with user authentication and progress tracking using React and Firebase.
+                </p>
+                <button class="btn btn-outline" disabled style="opacity: 0.5; cursor: not-allowed;">Coming Soon</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Adib. Building the future.</p>
+    </footer>
+</body>
+</html>

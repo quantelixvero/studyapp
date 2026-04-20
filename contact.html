@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Adib</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Adib.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 600px;">
+        <h1 class="text-gradient" style="text-align: center;">Get In Touch</h1>
+        <p style="color: var(--text-muted); text-align: center; margin-bottom: 40px;">
+            Have a question about my notes or want to collaborate on a project? Feel free to reach out!
+        </p>
+        
+        <div class="glass-panel">
+            <form id="contact-form" onsubmit="event.preventDefault(); alert('Thanks for the message! (This is a demo form)');">
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; color: var(--text-muted);">Name</label>
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; color: var(--text-muted);">Email</label>
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; color: var(--text-muted);">Message</label>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+            
+            <div style="margin-top: 40px; text-align: center; border-top: 1px solid var(--glass-border); padding-top: 20px;">
+                <h3 style="margin-bottom: 16px;">Connect with me</h3>
+                <div style="display: flex; justify-content: center; gap: 16px;">
+                    <a href="#" style="color: var(--primary); text-decoration: none; font-weight: 500;">GitHub</a>
+                    <a href="#" style="color: var(--secondary); text-decoration: none; font-weight: 500;">Facebook</a>
+                    <a href="mailto:contact@example.com" style="color: var(--text-color); text-decoration: none; font-weight: 500;">Email</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Adib. Stay focused.</p>
+    </footer>
+</body>
+</html>

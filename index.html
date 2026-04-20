@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adib | Student Portfolio & Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Adib.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero glass-panel">
+            <h1>Hi, I'm <span class="text-gradient">Adib</span></h1>
+            <p>Student | Future CSE @ BUET | Tech Enthusiast</p>
+            <div class="hero-buttons">
+                <a href="dashboard.html" class="btn btn-primary">View Dashboard</a>
+                <a href="projects.html" class="btn btn-outline">My Projects</a>
+            </div>
+        </section>
+
+        <h2 style="margin-top: 40px;" class="text-gradient">Quick Stats</h2>
+        <div class="stats-grid" style="margin-bottom: 40px;">
+            <div class="glass-panel stat-card">
+                <h3>Today's Study</h3>
+                <div class="stat-value" id="home-today-time">0h 0m</div>
+            </div>
+            <div class="glass-panel stat-card">
+                <h3>Current Streak</h3>
+                <div class="stat-value" id="home-streak">0 🔥</div>
+            </div>
+            <div class="glass-panel stat-card">
+                <h3>Weekly Goal</h3>
+                <div class="stat-value text-gradient">20h</div>
+            </div>
+        </div>
+
+        <h2 class="text-gradient">Featured Work</h2>
+        <div class="stats-grid">
+            <div class="glass-panel">
+                <h3>Study Tracker (Main App)</h3>
+                <p style="color: var(--text-muted); margin: 10px 0;">Track daily study hours, maintain streaks, and analyze weekly progress.</p>
+                <a href="dashboard.html" style="color: var(--secondary); text-decoration: none;">Launch App →</a>
+            </div>
+            <div class="glass-panel">
+                <h3>Notes Website</h3>
+                <p style="color: var(--text-muted); margin: 10px 0;">Organized collection of HSC notes, formulas, and question banks.</p>
+                <a href="https://seadib.blogspot.com" target="_blank" style="color: var(--secondary); text-decoration: none;">Visit Blog →</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Adib. Built with dedication.</p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script>
+        // Update home page stats on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const todayTotal = getTodayTotal();
+            const streak = calculateStreak();
+            
+            document.getElementById('home-today-time').innerText = formatMsToHM(todayTotal);
+            document.getElementById('home-streak').innerText = streak + ' 🔥';
+        });
+
+        function formatMsToHM(ms) {
+            if(ms === 0) return '0h 0m';
+            let totalMinutes = Math.floor(ms / 60000);
+            let hours = Math.floor(totalMinutes / 60);
+            let minutes = totalMinutes % 60;
+            return `${hours}h ${minutes}m`;
+        }
+    </script>
+</body>
+</html>

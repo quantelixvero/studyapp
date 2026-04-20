@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Adib Study Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Adib.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html" style="color: var(--secondary);">Dashboard</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="text-gradient">Study Dashboard</h1>
+        
+        <div class="dashboard-grid">
+            <!-- Timer Section -->
+            <div class="glass-panel timer-container">
+                <h2 style="margin-bottom: 20px;">Focus Timer</h2>
+                
+                <select id="subject-select" style="max-width: 250px; margin-bottom: 20px;">
+                    <option value="Physics">Physics</option>
+                    <option value="Chemistry">Chemistry</option>
+                    <option value="Math">Math</option>
+                    <option value="ICT">ICT</option>
+                    <option value="Biology">Biology</option>
+                </select>
+
+                <div class="timer-circle" id="time-display">
+                    00:00:00
+                </div>
+                
+                <div class="timer-controls">
+                    <button class="btn btn-primary" id="start-btn" onclick="startTimer()">Start</button>
+                    <button class="btn btn-outline" id="pause-btn" onclick="pauseTimer()">Pause</button>
+                    <button class="btn btn-outline" style="border-color: var(--danger); color: var(--danger);" id="stop-btn" onclick="stopSession()">Save Session</button>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div style="display: flex; flex-direction: column; gap: 24px;">
+                <div class="stats-grid">
+                    <div class="glass-panel stat-card">
+                        <h3>Today's Total</h3>
+                        <div class="stat-value" id="today-total">0h 0m</div>
+                    </div>
+                    <div class="glass-panel stat-card">
+                        <h3>Current Streak</h3>
+                        <div class="stat-value" id="streak-display">0 🔥</div>
+                    </div>
+                </div>
+
+                <div class="glass-panel" style="flex: 1;">
+                    <h3>Weekly Progress</h3>
+                    <canvas id="weeklyChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 40px;" class="text-gradient">Recent Sessions</h2>
+        <div class="glass-panel">
+            <div id="recent-sessions-list" style="display: flex; flex-direction: column; gap: 10px;">
+                <!-- Sessions will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Adib. Focus and Execute.</p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/chart.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
